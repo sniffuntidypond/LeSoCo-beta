@@ -236,14 +236,6 @@ namespace LeSoCo.UI
             {
                 exportPdfButton.gameObject.SetActive(false);
             }
-            if (fps60Button != null && fps60Button.transform.parent != null)
-            {
-                fps60Button.transform.parent.gameObject.SetActive(false);
-            }
-            else if (fps120Button != null && fps120Button.transform.parent != null)
-            {
-                fps120Button.transform.parent.gameObject.SetActive(false);
-            }
 
             Button saveBtnRef = saveButton != null ? saveButton : saveTraineeButton;
             if (saveBtnRef != null && saveBtnRef.transform.parent != null)
