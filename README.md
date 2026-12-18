@@ -14,7 +14,7 @@
 
 </div>
 
-> This is a student ran project. Every single line of code is written by AI slop.
+# **This is a student ran project. Every single line of code is written by AI slop.**
 
 ---
 
